@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+chromedriver
+*.csv
+*.xlsx
+블랙핑크*/
+cat/

@@ -1,0 +1,8 @@
+selenium
+webdriver-manager
+chromedriver-autoinstaller
+beautifulsoup4
+requests
+pandas
+numpy
+python-dotenv
